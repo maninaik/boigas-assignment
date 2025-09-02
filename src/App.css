@@ -4,3 +4,161 @@
   text-align: center;
   height: 100vh;
 }
+
+/* Chat History Styles */
+.chat-history {
+  position: relative;
+  display: inline-block;
+}
+
+.history-toggle {
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  font-size: 16px;
+  margin: 10px;
+  transition: background-color 0.2s;
+}
+
+.history-toggle:hover {
+  background: #0056b3;
+}
+
+.history-panel {
+  position: absolute;
+  top: 60px;
+  right: 0;
+  width: 300px;
+  max-height: 400px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  overflow: hidden;
+}
+
+.history-header {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  background: #f8f9fa;
+}
+
+.history-header h3 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+.history-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.new-chat-btn, .clear-btn {
+  padding: 6px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: white;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background-color 0.2s;
+}
+
+.new-chat-btn:hover {
+  background: #e9ecef;
+}
+
+.clear-btn {
+  color: #dc3545;
+  border-color: #dc3545;
+}
+
+.clear-btn:hover {
+  background: #dc3545;
+  color: white;
+}
+
+.history-list {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.no-history {
+  padding: 20px;
+  text-align: center;
+  color: #666;
+  font-style: italic;
+}
+
+.history-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 15px;
+  border-bottom: 1px solid #f0f0f0;
+  transition: background-color 0.2s;
+}
+
+.history-item:hover {
+  background: #f8f9fa;
+}
+
+.history-item:last-child {
+  border-bottom: none;
+}
+
+.history-content {
+  flex: 1;
+  cursor: pointer;
+  min-width: 0;
+}
+
+.history-title {
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.history-meta {
+  display: flex;
+  gap: 8px;
+  font-size: 12px;
+  color: #666;
+}
+
+.history-time {
+  font-weight: 500;
+}
+
+.history-count {
+  color: #999;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+  font-size: 14px;
+}
+
+.delete-btn:hover {
+  background: #f8d7da;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .history-panel {
+    width: 280px;
+    right: -20px;
+  }
+}

@@ -88,6 +88,7 @@ export const ChatProvider = ({ children }) => {
 
   const value = useMemo(() => ({
     messages,
+    setMessages,
     input,
     setInput,
     loading,
