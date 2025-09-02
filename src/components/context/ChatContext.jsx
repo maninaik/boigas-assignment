@@ -50,7 +50,7 @@ export const ChatProvider = ({ children }) => {
             },
             body: JSON.stringify({
               user_query: userMessage.content,
-              last_response_id: messages.length > 1 ? messages[messages.length - 1] : null,
+              last_response_id: messages.length > 1 ? messages[messages.length - 1].id : null,
             }),
           })
           if (!res.ok) {
